@@ -47,7 +47,7 @@ export default function EmailOtp() {
         </div>
       )}
 
-      {step === 3 && <div><strong>Email verified </strong></div>}
+      {step === 3 && <div><strong> </strong></div>}
 
       <p style={{ color: 'green' }}>{message}</p>
       <hr />
